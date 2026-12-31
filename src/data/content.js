@@ -52,11 +52,9 @@ export const hero = {
   detail: { src: "/capturas/detalle-total.webp", width: 405, height: 197 },
 };
 
-// PENDIENTE: el problema principal todavía no está decidido.
-// El fiado es un ejemplo provisorio. Para cambiarlo alcanza con editar este bloque
-// (docs/PENDIENTES.md tiene otros candidatos ya escritos) y poner `provisional: false`.
+// El problema que va destacado debajo de la portada. `provisional: true` avisa que falta decidirlo.
 export const mainProblem = {
-  provisional: true,
+  provisional: false,
   title: "¿Cuánta plata te deben hoy?",
   text: "Si la respuesta está en un cuaderno, no la sabés. Lo que no se anotó se pierde, y lo que se anotó mal se discute con el cliente.",
   before: {

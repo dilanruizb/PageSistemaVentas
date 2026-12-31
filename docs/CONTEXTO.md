@@ -12,6 +12,7 @@ Primera versión: 31/12/2026, hecha en el proyecto de Claude «SistemaVentas». 
 - Instagram: https://www.instagram.com/disoft.sistemas
 - El precio no se muestra: se consulta por WhatsApp. Puede que cobre por mes.
 - La página le habla a cualquier comercio.
+- El problema principal es el fiado: «¿Cuánta plata te deben hoy?».
 - Se publica en Vercel, como el portafolio.
 - En el celular no aparece el botón de descarga, porque el programa no funciona ahí (`src/hooks/useDevice.js`).
 - Lleva términos y condiciones, privacidad y cookies.
@@ -22,7 +23,6 @@ Primera versión: 31/12/2026, hecha en el proyecto de Claude «SistemaVentas». 
 - Logo rectangular en el encabezado, sobre blanco porque sus letras son azul oscuro. El redondo va en el pie y en el ícono de la pestaña.
 - Colores tomados del logo. Letras Montserrat (títulos), Figtree (textos) y Caveat (sólo el cuaderno).
 - El enlace de WhatsApp usa `5491122558637`: 54 de Argentina, 9 de celular y el número. **Falta probarlo desde un celular.**
-- El problema principal muestra el fiado como ejemplo provisorio.
 - En una PC con Windows el botón descarga el instalador. En Mac o Linux ofrece mandarse el enlace.
 - Se agregó: capturas con ampliación, demo contra licencia, pasos para instalar, aviso de la advertencia de Windows, preguntas frecuentes y barra fija en el celular.
 - Cookies: hay página, pero no cartel, porque el sitio no usa cookies y no hay nada que aceptar.

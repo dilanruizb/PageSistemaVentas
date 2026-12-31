@@ -16,7 +16,7 @@ npm run preview  # prueba lo generado
 | Qué | Dónde |
 |---|---|
 | Textos, WhatsApp, Instagram, preguntas | `src/data/content.js` |
-| Problema principal (hoy es provisorio) | `mainProblem` en `src/data/content.js` |
+| Problema principal | `mainProblem` en `src/data/content.js` |
 | Páginas legales y datos de quien vende | `legal` en `src/data/content.js` |
 | Protecciones de seguridad del sitio | `vercel.json` |
 | Colores y diseño | `src/styles/global.css` |
