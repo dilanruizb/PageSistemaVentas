@@ -61,9 +61,9 @@ export const mainProblem = {
     title: "Haciendo la cuenta a mano",
     // `struck` muestra el renglón tachado.
     lines: [
-      { text: "Vendí en el mes", amount: "350.440" },
+      { text: "Vendí en el mes", amount: "469.860" },
       { text: "Me costó (falta una boleta)", amount: "???" },
-      { text: "Gané", amount: "140.000", struck: true },
+      { text: "Gané", amount: "220.000", struck: true },
       { text: "Gané, creo", amount: "95.000", struck: true },
       { text: "¿Cuánto gané?", amount: "???" },
     ],
@@ -73,11 +73,11 @@ export const mainProblem = {
     full: true,
     image: {
       name: "reportes-resumen",
-      width: 1704,
-      height: 1074,
+      width: 1019,
+      height: 680,
       alt: "Resumen del período con las ventas, las compras y la ganancia bruta estimada",
     },
-    detail: { src: "/capturas/detalle-ganancia.webp", width: 274, height: 180 },
+    detail: { src: "/capturas/detalle-ganancia.webp", width: 360, height: 228 },
   },
   solutions: [
     { title: "Cargás cuánto te cuesta cada cosa", text: "Cada producto tiene su costo al lado del precio de venta." },
@@ -140,7 +140,7 @@ export const screens = [
   { name: "vencimientos", width: 1704, height: 1074, title: "Vencimientos", text: "Qué vence, cuándo y cuánta plata es." },
   { name: "reposicion", width: 1704, height: 1074, title: "Lista de reposición", text: "El pedido de cada proveedor, listo para copiar.", full: true },
   { name: "promociones", width: 1704, height: 1074, title: "Promociones", text: "Combos, 3x2 y descuentos por día y horario.", full: true },
-  { name: "reportes-resumen", width: 1704, height: 1074, title: "Reportes", text: "El resumen del período, para exportar a Excel o PDF.", full: true },
+  { name: "reportes-resumen", width: 1019, height: 680, title: "Reportes", text: "El resumen del período, para exportar a Excel o PDF.", full: true },
 ];
 
 export const plans = {

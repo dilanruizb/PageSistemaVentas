@@ -38,4 +38,4 @@ Primera versión: 31/12/2026, hecha en el proyecto de Claude «SistemaVentas». 
 
 ## De dónde salen las capturas
 
-Del manual, en el repositorio `Ventas`: `DOCUMENTACION_MANUAL_USUARIO/20_FUENTE/img/`. Tienen datos inventados. Son de la versión 1.1.21.
+Del manual, en el repositorio `Ventas`: `DOCUMENTACION_MANUAL_USUARIO/20_FUENTE/img/`. Tienen datos inventados. Son de la versión 1.1.21. La de Reportes (`reportes-resumen` y `detalle-ganancia`) se sacó del sistema instalado, con ventas de muestra.
