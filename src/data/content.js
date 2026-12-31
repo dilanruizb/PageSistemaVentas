@@ -192,8 +192,6 @@ export const faqs = [
 // Páginas legales. Si cambia cómo funciona la página o cómo se vende, hay que actualizarlas junto con `updated`.
 export const legal = {
   updated: "31 de diciembre de 2026",
-  // PENDIENTE: completar con los datos de quien vende. Lo que está vacío no se muestra y `npm run build` avisa.
-  owner: { name: "", taxId: "", address: "" },
   nav: [
     { href: "/terminos", label: "Términos y condiciones" },
     { href: "/privacidad", label: "Privacidad" },

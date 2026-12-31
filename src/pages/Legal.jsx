@@ -1,11 +1,10 @@
-import { contact, legal } from "../data/content";
+import { contact, legal, site } from "../data/content";
 import WhatsAppButton from "../components/WhatsAppButton";
 import usePageTitle from "../hooks/usePageTitle";
 
 // Términos, privacidad, cookies y arrepentimiento: todas usan `legal.pages` de content.js.
 function Legal({ page }) {
   usePageTitle(page.title);
-  const { name, taxId, address } = legal.owner;
 
   return (
     <main id="contenido" tabIndex={-1} className="container section legal">
@@ -35,8 +34,7 @@ function Legal({ page }) {
       <section>
         <h2>Quién responde</h2>
         <p>
-          {[name || "DISOFT", taxId && `CUIT ${taxId}`, address].filter(Boolean).join(", ")}. Consultas y reclamos por
-          WhatsApp al {contact.whatsappLabel}.
+          {site.brand}. Consultas y reclamos por WhatsApp al {contact.whatsappLabel}.
         </p>
       </section>
       <p className="small">Última actualización: {legal.updated}.</p>

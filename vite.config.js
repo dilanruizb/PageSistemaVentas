@@ -61,9 +61,6 @@ function seo() {
       writeFileSync(join(options.dir, "404.html"), variant({ title: `Página no encontrada | ${site.brand}`, path: "/404" }));
     },
     generateBundle() {
-      if (!legal.owner.name) {
-        this.warn("Faltan los datos de quien vende (legal.owner en src/data/content.js).");
-      }
       if (mainProblem.provisional) {
         this.warn("El problema principal sigue siendo provisorio (mainProblem en src/data/content.js).");
       }

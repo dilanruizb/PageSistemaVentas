@@ -4,8 +4,6 @@
 
 1. **Dominio propio**, o usar el que da Vercel (hoy `page-sistema-ventas.vercel.app`).
 
-2. **Datos de quien vende** para las páginas legales: nombre o razón social, CUIT y domicilio. Van en `legal.owner` de `src/data/content.js`; mientras estén vacíos no se muestran y `npm run build` avisa.
-
 ## Falta hacer
 
 - Hacer revisar los textos legales por un profesional antes de empezar a vender.

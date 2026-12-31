@@ -15,7 +15,7 @@ Primera versión: 31/12/2026, hecha en el proyecto de Claude «SistemaVentas». 
 - El problema principal es no saber cuánto se gana, porque le pasa a cualquier comercio. Antes se había elegido el fiado, que pasó a «También resuelve esto». La ganancia (bruta estimada) está en Reportes, que necesita licencia: la sección lo aclara.
 - Se publica en Vercel, como el portafolio.
 - En el celular no aparece el botón de descarga, porque el programa no funciona ahí (`src/hooks/useDevice.js`).
-- Lleva términos y condiciones, privacidad y cookies.
+- Lleva términos y condiciones, privacidad y cookies. Sin nombre, CUIT ni domicilio: sólo DISOFT y el WhatsApp.
 - Mandó dos logos (rectangular y redondo) y pidió que Claude eligiera.
 
 ## Elegido por Claude (se puede cambiar)
