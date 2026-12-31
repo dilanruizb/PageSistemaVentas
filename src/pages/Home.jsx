@@ -8,7 +8,7 @@ import Faq from "../components/Faq";
 
 function Home() {
   return (
-    <main>
+    <main id="contenido" tabIndex={-1}>
       <Hero />
       <MainProblem />
       <Problems />

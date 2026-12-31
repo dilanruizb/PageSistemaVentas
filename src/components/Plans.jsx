@@ -1,5 +1,6 @@
 import { Check, Plus } from "lucide-react";
-import { plans } from "../data/content";
+import { mobileDownload, plans } from "../data/content";
+import useDevice from "../hooks/useDevice";
 import DownloadButton from "./DownloadButton";
 import WhatsAppButton from "./WhatsAppButton";
 
@@ -20,12 +21,14 @@ function Plan({ plan, icon: Icon, className = "", children }) {
 }
 
 function Plans() {
+  const isMobile = useDevice() === "movil";
+
   return (
     <section id="demo" className="section container">
       <h2>Qué trae la demo y qué suma la licencia</h2>
       <div className="plans">
         <Plan plan={plans.demo} icon={Check}>
-          <DownloadButton />
+          {isMobile ? <p className="small muted">{mobileDownload.short}</p> : <DownloadButton />}
         </Plan>
         <Plan plan={plans.license} icon={Plus} className="plan-full">
           <WhatsAppButton message="price">Consultar el precio</WhatsAppButton>

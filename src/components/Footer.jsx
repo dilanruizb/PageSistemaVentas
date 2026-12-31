@@ -1,5 +1,5 @@
 import { FaInstagram } from "react-icons/fa";
-import { contact, nav, site } from "../data/content";
+import { contact, legal, nav, site } from "../data/content";
 import WhatsAppButton from "./WhatsAppButton";
 
 function Footer() {
@@ -22,6 +22,9 @@ function Footer() {
       <div className="container footer-bottom">
         <nav aria-label="Pie de página">
           {nav.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}
+        </nav>
+        <nav aria-label="Información legal">
+          {legal.nav.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}
         </nav>
         <span>© {new Date().getFullYear()} {site.brand}</span>
       </div>

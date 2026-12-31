@@ -1,9 +1,12 @@
-import { hero } from "../data/content";
+import { hero, mobileDownload } from "../data/content";
+import useDevice from "../hooks/useDevice";
 import DownloadButton from "./DownloadButton";
 import Screenshot from "./Screenshot";
 import WhatsAppButton from "./WhatsAppButton";
 
 function Hero() {
+  const isMobile = useDevice() === "movil";
+
   return (
     <section id="inicio" className="hero container">
       <div className="hero-content">
@@ -13,6 +16,7 @@ function Hero() {
           <DownloadButton />
           <WhatsAppButton>Consultar por WhatsApp</WhatsAppButton>
         </div>
+        {isMobile && <p className="small muted">{mobileDownload.short}</p>}
         <ul className="facts">
           {hero.facts.map((fact) => <li key={fact}>{fact}</li>)}
         </ul>

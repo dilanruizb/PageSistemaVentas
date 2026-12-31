@@ -17,6 +17,8 @@ npm run preview  # prueba lo generado
 |---|---|
 | Textos, WhatsApp, Instagram, preguntas | `src/data/content.js` |
 | Problema principal (hoy es provisorio) | `mainProblem` en `src/data/content.js` |
+| Páginas legales y datos de quien vende | `legal` en `src/data/content.js` |
+| Protecciones de seguridad del sitio | `vercel.json` |
 | Colores y diseño | `src/styles/global.css` |
 | Capturas | `public/capturas/`: `nombre.webp` y `nombre-800.webp` (800 px de ancho) |
 | Imagen al compartir el enlace | `public/og-image.jpg` (1200 x 630) |

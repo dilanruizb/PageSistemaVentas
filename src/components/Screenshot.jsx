@@ -9,6 +9,7 @@ function Screenshot({ image, sizes = "(min-width: 960px) 50vw, 92vw", eager = fa
       height={image.height}
       alt={image.alt ?? `Pantalla ${image.title}`}
       loading={eager ? "eager" : "lazy"}
+      fetchPriority={eager ? "high" : "auto"}
       className={`screenshot ${className}`}
     />
   );

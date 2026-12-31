@@ -1,12 +1,13 @@
-import DownloadButton from "./DownloadButton";
 import WhatsAppButton from "./WhatsAppButton";
 
-// Celular: barra fija abajo con las dos acciones. PC: sólo el botón de WhatsApp en la esquina.
+// WhatsApp siempre a mano: barra fija abajo en el celular, botón en la esquina en la PC.
 function MobileBar() {
   return (
     <div className="mobile-bar">
-      <WhatsAppButton>WhatsApp</WhatsAppButton>
-      <DownloadButton label="Descargar" shareLabel="Mandar a mi PC" />
+      <WhatsAppButton>
+        <span className="only-small">Consultar por WhatsApp</span>
+        <span className="only-large">WhatsApp</span>
+      </WhatsAppButton>
     </div>
   );
 }

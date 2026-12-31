@@ -13,6 +13,8 @@ Primera versión: 31/12/2026, hecha en el proyecto de Claude «SistemaVentas». 
 - El precio no se muestra: se consulta por WhatsApp. Puede que cobre por mes.
 - La página le habla a cualquier comercio.
 - Se publica en Vercel, como el portafolio.
+- En el celular no aparece el botón de descarga, porque el programa no funciona ahí (`src/hooks/useDevice.js`).
+- Lleva términos y condiciones, privacidad y cookies.
 - Mandó dos logos (rectangular y redondo) y pidió que Claude eligiera.
 
 ## Elegido por Claude (se puede cambiar)
@@ -21,8 +23,11 @@ Primera versión: 31/12/2026, hecha en el proyecto de Claude «SistemaVentas». 
 - Colores tomados del logo. Letras Montserrat (títulos), Figtree (textos) y Caveat (sólo el cuaderno).
 - El enlace de WhatsApp usa `5491122558637`: 54 de Argentina, 9 de celular y el número. **Falta probarlo desde un celular.**
 - El problema principal muestra el fiado como ejemplo provisorio.
-- En una PC con Windows el botón descarga el instalador. En otros equipos ofrece mandarse el enlace, porque el programa no funciona en el celular.
+- En una PC con Windows el botón descarga el instalador. En Mac o Linux ofrece mandarse el enlace.
 - Se agregó: capturas con ampliación, demo contra licencia, pasos para instalar, aviso de la advertencia de Windows, preguntas frecuentes y barra fija en el celular.
+- Cookies: hay página, pero no cartel, porque el sitio no usa cookies y no hay nada que aceptar.
+- Páginas legales según la Ley 25.326 (datos personales) y la [Disposición 954/2025](https://www.boletinoficial.gob.ar/detalleAviso/primera/330827/20250904) (botones de arrepentimiento y de baja: hay que responder con un código dentro de las 24 horas).
+- Las protecciones del sitio están en `vercel.json`. Si se suma un servicio externo (videos, estadísticas), hay que permitirlo en `Content-Security-Policy`.
 
 ## De dónde sale el instalador
 

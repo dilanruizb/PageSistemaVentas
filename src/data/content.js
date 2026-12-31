@@ -19,6 +19,9 @@ export const contact = {
     general: "¡Hola! Vi la página del Sistema de Ventas de DISOFT y quiero hacerte una consulta.",
     price: "¡Hola! Vi la página del Sistema de Ventas de DISOFT y quiero saber el precio para mi comercio.",
     install: "¡Hola! Estoy instalando la demo del Sistema de Ventas de DISOFT y necesito ayuda.",
+    withdraw: "Hola. Quiero arrepentirme de la compra del Sistema de Ventas de DISOFT. Nombre: . Fecha de compra: .",
+    cancel: "Hola. Quiero dar de baja el servicio del Sistema de Ventas de DISOFT. Nombre: .",
+    data: "Hola. Quiero consultar, corregir o borrar los datos personales míos que tengas. Nombre: .",
   },
 };
 
@@ -37,7 +40,7 @@ export const nav = [
   { href: "/#problema", label: "Qué resuelve" },
   { href: "/#pantallas", label: "Pantallas" },
   { href: "/#demo", label: "Demo y licencia" },
-  { href: "/#descargar", label: "Descargar" },
+  { href: "/#descargar", label: "Cómo instalarlo" },
   { href: "/#preguntas", label: "Preguntas" },
 ];
 
@@ -161,6 +164,14 @@ export const steps = [
   { title: "Creá tu usuario y empezá", text: "Los 30 días de prueba corren desde el primer uso." },
 ];
 
+// En el celular no hay botón de descarga: se muestra esto en su lugar.
+export const mobileDownload = {
+  short: "La demo se descarga desde una PC con Windows.",
+  title: "Descargala desde tu PC",
+  text: "El programa funciona en Windows. Abrí esta página en la computadora donde lo vas a usar y ahí vas a ver el botón de descarga.",
+  share: "Mandarme el enlace de la página",
+};
+
 export const windowsNotice = {
   title: "Windows puede mostrar una advertencia al instalar",
   text: "Aparece porque el instalador todavía no tiene firma digital. Si lo descargaste desde esta página, tocá «Más información» y después «Ejecutar de todas formas».",
@@ -174,5 +185,112 @@ export const faqs = [
   { q: "¿Sirve para mi rubro?", a: "Sirve para comercios que venden productos por unidad, por bulto o por peso. No maneja talles ni colores: cada variante se carga como un producto aparte." },
   { q: "¿Hace factura electrónica?", a: "No. Emite tickets y comprobantes internos, que no son válidos como factura." },
   { q: "¿Qué necesito además de la PC?", a: "Nada obligatorio. Si tenés lector de códigos de barras, impresora de tickets de 58 u 80 mm o balanza que imprime etiquetas, los podés usar." },
-  { q: "¿Lo puedo usar en el celular?", a: "No, es un programa para PC con Windows. Desde el celular podés mandarte el enlace y descargarlo después en la computadora." },
+  { q: "¿Lo puedo usar en el celular?", a: "No, es un programa para PC con Windows. La demo se descarga desde la computadora donde la vas a usar." },
 ];
+
+// Páginas legales. Si cambia cómo funciona la página o cómo se vende, hay que actualizarlas junto con `updated`.
+export const legal = {
+  updated: "31 de diciembre de 2026",
+  // PENDIENTE: completar con los datos de quien vende. Lo que está vacío no se muestra y `npm run build` avisa.
+  owner: { name: "", taxId: "", address: "" },
+  nav: [
+    { href: "/terminos", label: "Términos y condiciones" },
+    { href: "/privacidad", label: "Privacidad" },
+    { href: "/cookies", label: "Cookies" },
+    { href: "/arrepentimiento", label: "Botón de arrepentimiento" },
+    { href: "/arrepentimiento#baja", label: "Botón de baja de servicio" },
+  ],
+  pages: [
+    {
+      path: "/terminos",
+      title: "Términos y condiciones | DISOFT",
+      heading: "Términos y condiciones",
+      description: "Condiciones de uso de la página, la demo y la licencia del Sistema de Ventas de DISOFT.",
+      intro: "Estas son las condiciones para usar esta página, la demo y el Sistema de Ventas.",
+      sections: [
+        { title: "Qué es el sistema", text: ["Es un programa de punto de venta y gestión para comercios. Funciona en PC con Windows 10 u 11 de 64 bits y guarda los datos en esa PC."] },
+        { title: "La demo", text: ["Es gratis y dura 30 días desde el primer uso. Trae las funciones que se detallan en la página principal; las marcadas como «Con licencia» no están incluidas.", "Cuando termina, tus datos no se borran: podés consultarlos, cerrar la caja y hacer copias de seguridad. Descargar la demo no te obliga a comprar."] },
+        { title: "La licencia", text: ["Cada licencia sirve para una PC. El precio, la forma de pago y lo que incluye se acuerdan por WhatsApp antes de contratar.", "La licencia te permite usar el programa en tu comercio. No te permite revenderlo, copiarlo para otros ni modificarlo. El programa y la marca siguen siendo de DISOFT."] },
+        { title: "Facturación", text: ["El sistema emite tickets y comprobantes internos, que no son válidos como factura. No hace factura electrónica: cumplir con las obligaciones fiscales de tu comercio queda a tu cargo."] },
+        { title: "Tus datos y las copias de seguridad", text: ["Los datos que cargás son tuyos y quedan en tu PC. Guardá copias en un pendrive o disco externo y comprobá cada tanto que estén al día: si la PC se rompe y no hay una copia afuera, los datos se pueden perder."] },
+        { title: "Precios, saldos y avisos", text: ["El sistema calcula con lo que se carga. Revisá precios, stock y vencimientos antes de tomar decisiones: los avisos ayudan, pero no reemplazan ese control."] },
+        { title: "Descarga segura", text: ["El instalador oficial es el que se descarga desde esta página, que lo toma de GitHub. No uses copias que te lleguen por otro lado."] },
+        { title: "Esta página", text: ["Las capturas usan datos de ejemplo y pueden cambiar con cada versión. Los enlaces a WhatsApp, Instagram y GitHub llevan a servicios de otras empresas, que tienen sus propias condiciones."] },
+        {
+          title: "Ley y reclamos",
+          text: ["Se aplican las leyes de la República Argentina. Nada de lo escrito acá limita los derechos que te da la Ley 24.240 de Defensa del Consumidor cuando corresponda.", "Si tenés un problema, escribime primero por WhatsApp. También podés reclamar ante Defensa del Consumidor."],
+          links: [{ href: "https://www.argentina.gob.ar/servicio/iniciar-un-reclamo-ante-defensa-de-las-y-los-consumidores", label: "Iniciar un reclamo en Defensa del Consumidor" }],
+        },
+      ],
+    },
+    {
+      path: "/privacidad",
+      title: "Política de privacidad | DISOFT",
+      heading: "Política de privacidad",
+      description: "Qué datos se usan en la página del Sistema de Ventas de DISOFT, para qué y cómo pedir que se borren.",
+      intro: "Esta página no te pide datos: no tiene formularios, registro ni herramientas que midan tus visitas.",
+      sections: [
+        { title: "Si me escribís", text: ["Por WhatsApp o Instagram recibo tu número o usuario y lo que me cuentes. Lo uso para responderte, pasarte un precio, activar la licencia o ayudarte con el sistema. No vendo esos datos ni los uso para otra cosa.", "Me los das porque querés: si no los compartís, quizás no pueda responderte."] },
+        {
+          title: "Servicios de otras empresas",
+          text: ["Como en cualquier página, hay empresas que reciben datos técnicos, como tu dirección de internet (IP) y tu navegador, y pueden procesarlos fuera de la Argentina:"],
+          items: [
+            "Vercel, que aloja la página.",
+            "GitHub, de donde sale el instalador. Desde una computadora, la página también le consulta cuál es la última versión.",
+            "WhatsApp e Instagram, sólo si tocás esos botones.",
+          ],
+        },
+        { title: "Lo que cargás en el sistema", text: ["Tus ventas, clientes y productos se guardan en tu PC, no en esta página. Si cargás datos de tus clientes, vos sos responsable de cuidarlos.", "Si para ayudarte me mandás una captura o una copia de tus datos, la uso sólo para eso."] },
+        { title: "Cuánto tiempo los guardo", text: ["Guardo las conversaciones mientras hagan falta para atenderte o para cumplir una obligación legal. Podés pedirme que las borre."] },
+        {
+          title: "Tus derechos",
+          text: [
+            "Según la Ley 25.326 podés pedir gratis qué datos tuyos tengo, y que los corrija, actualice o borre. El plazo de respuesta es de 10 días corridos para consultarlos y de 5 días hábiles para corregirlos o borrarlos.",
+            "Si no te respondo o la respuesta no alcanza, podés denunciarlo ante la Agencia de Acceso a la Información Pública, que es el organismo que controla el cumplimiento de esa ley.",
+          ],
+          whatsapp: { message: "data", label: "Pedir por mis datos" },
+          links: [{ href: "https://www.argentina.gob.ar/aaip/datospersonales/derechos", label: "Tus derechos, según la Agencia de Acceso a la Información Pública" }],
+        },
+      ],
+    },
+    {
+      path: "/cookies",
+      title: "Cookies | DISOFT",
+      heading: "Cookies",
+      description: "La página del Sistema de Ventas de DISOFT no usa cookies.",
+      intro: "Esta página no usa cookies. Por eso no te aparece un cartel para aceptarlas.",
+      sections: [
+        { title: "Qué son", text: ["Son archivos chicos que una página guarda en tu navegador, por ejemplo para recordarte o para mostrarte publicidad."] },
+        { title: "Qué pasa acá", text: ["No guardo cookies propias, no hay publicidad y no se sigue lo que hacés en la página."] },
+        { title: "Cuando salís de la página", text: ["WhatsApp, Instagram y GitHub pueden usar sus propias cookies cuando abrís sus enlaces. Eso lo decide cada empresa y lo podés manejar desde tu navegador."] },
+        { title: "Si esto cambia", text: ["Si algún día la página empieza a usar cookies que no sean indispensables, lo voy a avisar acá y te voy a pedir permiso antes."] },
+      ],
+    },
+    {
+      path: "/arrepentimiento",
+      title: "Arrepentimiento y baja | DISOFT",
+      heading: "Arrepentimiento y baja",
+      description: "Cómo arrepentirte de una compra o dar de baja el servicio del Sistema de Ventas de DISOFT.",
+      intro: "Desde acá podés cancelar una compra reciente o pedir la baja. No hace falta registrarse.",
+      sections: [
+        {
+          id: "arrepentimiento",
+          title: "Botón de arrepentimiento",
+          text: [
+            "Si contrataste a distancia como consumidor, tenés 10 días corridos para arrepentirte, sin explicar el motivo y sin costo.",
+            "La ley prevé excepciones, por ejemplo cuando la compra se usa para una actividad comercial. Ante la duda, escribime igual y lo vemos.",
+          ],
+          whatsapp: { message: "withdraw", label: "Quiero arrepentirme" },
+        },
+        {
+          id: "baja",
+          title: "Botón de baja de servicio",
+          text: ["Si tenés un servicio contratado y no querés seguir, pedí la baja por acá."],
+          whatsapp: { message: "cancel", label: "Quiero dar de baja" },
+        },
+        { title: "Qué pasa después", text: ["Dentro de las 24 horas te mando por WhatsApp un código que identifica tu pedido. Puedo pedirte algún dato para confirmar que sos vos."] },
+        { title: "Si estás usando la demo", text: ["No tenés que dar de baja nada: es gratis y no se renueva. Si no la querés más, desinstalala desde Windows."] },
+      ],
+    },
+  ],
+};
