@@ -55,34 +55,36 @@ export const hero = {
 // El problema que va destacado debajo de la portada. `provisional: true` avisa que falta decidirlo.
 export const mainProblem = {
   provisional: false,
-  title: "¿Cuánta plata te deben hoy?",
-  text: "Si la respuesta está en un cuaderno, no la sabés. Lo que no se anotó se pierde, y lo que se anotó mal se discute con el cliente.",
+  title: "Vendiste todo el mes. ¿Sabés cuánto ganaste?",
+  text: "Que entre plata no quiere decir que estés ganando. Si no sabés cuánto te costó lo que vendiste, trabajás todo el mes a ciegas.",
   before: {
-    title: "Con el cuaderno",
+    title: "Haciendo la cuenta a mano",
     // `struck` muestra el renglón tachado.
     lines: [
-      { text: "Ana", amount: "3.950", struck: true },
-      { text: "Ana (pagó 3.000?)", amount: "950" },
-      { text: "Señora de la vuelta", amount: "???" },
-      { text: "Ana, yerba y queso", amount: "11.690" },
-      { text: "Jorge", amount: "4.200", struck: true },
+      { text: "Vendí en el mes", amount: "350.440" },
+      { text: "Me costó (falta una boleta)", amount: "???" },
+      { text: "Gané", amount: "140.000", struck: true },
+      { text: "Gané, creo", amount: "95.000", struck: true },
+      { text: "¿Cuánto gané?", amount: "???" },
     ],
   },
   after: {
     title: "Con el Sistema de Ventas",
+    full: true,
     image: {
-      name: "cliente-cuenta",
+      name: "reportes-resumen",
       width: 1704,
       height: 1074,
-      alt: "Cuenta corriente de una clienta con su saldo, su límite y los comprobantes pendientes",
+      alt: "Resumen del período con las ventas, las compras y la ganancia bruta estimada",
     },
-    detail: { src: "/capturas/detalle-saldo.webp", width: 310, height: 132 },
+    detail: { src: "/capturas/detalle-ganancia.webp", width: 274, height: 180 },
   },
   solutions: [
-    { title: "Se anota al vender", text: "Elegís el cliente, cobrás con «Cuenta corriente» y la deuda queda cargada en el momento." },
-    { title: "Ves quién debe y desde cuándo", text: "Cada cliente tiene su saldo, su límite y la deuda separada en 30, 60 y 90 días." },
-    { title: "Cobrás una parte y sale el recibo", text: "El pago descuenta primero lo más viejo y el cliente se lleva su comprobante." },
+    { title: "Cargás cuánto te cuesta cada cosa", text: "Cada producto tiene su costo al lado del precio de venta." },
+    { title: "Ves la ganancia estimada", text: "Elegís las fechas y el sistema descuenta el costo de lo que vendiste. Los gastos, como el alquiler o la luz, van aparte.", full: true },
+    { title: "Comparás con el período anterior", text: "Ves si vendiste más o menos que antes y lo exportás a Excel o PDF.", full: true },
   ],
+  note: "En la demo ya ves las ventas del mes y el costo de cada producto. El resumen con la ganancia viene con la licencia.",
 };
 
 // `full: true` marca lo que necesita la licencia (no está en la demo).
@@ -112,7 +114,7 @@ export const problemGroups = [
     title: "La plata",
     items: [
       { problem: "La caja no cierra y nadie sabe por qué", solution: "Cada ingreso y cada retiro queda registrado, y el cierre calcula la diferencia." },
-      { problem: "Vendés todo el mes y no sabés cuánto ganaste", solution: "El resumen compara ventas, compras y ganancia estimada con el período anterior.", full: true },
+      { problem: "Fiás y no sabés cuánto te deben", solution: "Cada cliente tiene su cuenta, con su saldo, su límite y la deuda separada en 30, 60 y 90 días." },
       { problem: "No sabés cuánto le debés a cada proveedor", solution: "Cada uno tiene su cuenta, con compras, pagos y saldo.", full: true },
       { problem: "Se te pasa la fecha de un cheque", solution: "La cartera avisa cuáles hay que depositar y cuáles se debitan pronto.", full: true },
     ],
@@ -133,6 +135,7 @@ export const screens = [
   { name: "inicio", width: 2037, height: 1149, title: "Inicio", text: "Las ventas del día, la caja, lo que te deben y lo que falta." },
   { name: "pos-cobrar", width: 1430, height: 1097, title: "Cobrar", text: "Efectivo, transferencia, QR, tarjetas o cuenta corriente." },
   { name: "caja", width: 1704, height: 1074, title: "Caja", text: "Lo que entró, lo que salió y lo que tiene que haber." },
+  { name: "cliente-cuenta", width: 1704, height: 1074, title: "Cuentas corrientes", text: "Cuánto te debe cada cliente y desde cuándo." },
   { name: "productos", width: 1704, height: 1074, title: "Productos", text: "Precios, costos y stock, con importación desde Excel." },
   { name: "vencimientos", width: 1704, height: 1074, title: "Vencimientos", text: "Qué vence, cuándo y cuánta plata es." },
   { name: "reposicion", width: 1704, height: 1074, title: "Lista de reposición", text: "El pedido de cada proveedor, listo para copiar.", full: true },

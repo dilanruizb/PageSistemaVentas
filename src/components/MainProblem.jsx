@@ -1,8 +1,9 @@
 import { mainProblem } from "../data/content";
+import FullTag from "./FullTag";
 import Screenshot from "./Screenshot";
 
 function MainProblem() {
-  const { title, text, before, after, solutions, provisional } = mainProblem;
+  const { title, text, before, after, solutions, note, provisional } = mainProblem;
 
   return (
     <section id="problema" className="band-dark">
@@ -27,10 +28,10 @@ function MainProblem() {
             </ul>
           </div>
           <div>
-            <h3>{after.title}</h3>
+            <h3>{after.title} {after.full && <FullTag />}</h3>
             <div className="zoomed">
               <Screenshot image={after.image} />
-              <img {...after.detail} alt="" loading="lazy" className="zoom-detail zoom-left" />
+              <img {...after.detail} alt="" loading="lazy" className="zoom-detail zoom-right" />
             </div>
           </div>
         </div>
@@ -38,11 +39,12 @@ function MainProblem() {
         <ul className="solutions">
           {solutions.map((item) => (
             <li key={item.title}>
-              <h3>{item.title}</h3>
+              <h3>{item.title} {item.full && <FullTag />}</h3>
               <p>{item.text}</p>
             </li>
           ))}
         </ul>
+        <p className="lead">{note}</p>
       </div>
     </section>
   );

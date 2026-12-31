@@ -92,7 +92,6 @@ main:focus { outline: none; }
 .screenshot { width: 100%; border-radius: 10px; border: 1px solid var(--line); }
 .zoom-detail { position: absolute; bottom: 0; width: 58%; max-width: 300px; border-radius: 10px; border: 2px solid var(--blue); box-shadow: 0 14px 34px rgb(6 21 48 / .28); }
 .zoom-right { right: -6px; }
-.zoom-left { left: -6px; }
 
 /* Problema principal */
 .dev-note { background: #ffe08a; color: #3a2a00; padding: 6px 12px; border-radius: 6px; font-weight: 700; margin-bottom: 20px; width: fit-content; }
@@ -108,6 +107,7 @@ main:focus { outline: none; }
 .notebook .struck { text-decoration: line-through 2px; opacity: .7; }
 .solutions { display: grid; gap: 24px; margin-top: 48px; }
 .solutions li { border-top: 2px solid var(--cyan); padding-top: 14px; }
+.solutions + .lead { margin-top: 36px; }
 .solutions p { color: #c9d8f2; margin-top: 6px; }
 
 /* Otros problemas */
@@ -222,7 +222,6 @@ main:focus { outline: none; }
   .navigation a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
   .hero { grid-template-columns: 1fr 1.12fr; align-items: center; gap: 56px; padding-block: 72px 96px; }
   .zoom-right { right: -16px; }
-  .zoom-left { left: -16px; }
   .compare { grid-template-columns: 1fr 1.7fr; gap: 56px; }
   .download { grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
   .download-box { padding: 32px; }
